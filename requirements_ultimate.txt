@@ -1,0 +1,41 @@
+# requirements_ultimate.txt - Complete dependencies for 20-hour training
+
+# Core ML
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+peft>=0.6.0
+bitsandbytes>=0.41.0
+scipy>=1.10.0
+
+# Datasets
+datasets>=2.14.0
+kaggle>=1.5.16
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+lxml>=4.9.0
+aiohttp>=3.8.0
+fake-useragent>=1.4.0
+cloudscraper>=1.2.71
+
+# Data processing
+tqdm>=4.65.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+nltk>=3.8.0
+spacy>=3.6.0
+
+# Utilities
+tensorboard>=2.14.0
+wandb>=0.15.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+colorama>=0.4.6
